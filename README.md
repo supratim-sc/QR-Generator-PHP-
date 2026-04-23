@@ -1,10 +1,10 @@
 # 🔳 QR Generator
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Open%20App-success?style=for-the-badge&logo=google-chrome)](https://www.qr.iswpl.org/)
-![GitHub stars](https://img.shields.io/github/stars/supratim-sc/QR-Generator-PHP-?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/supratim-sc/QR-Generator-PHP-?style=for-the-badge)
-![GitHub issues](https://img.shields.io/github/issues/supratim-sc/QR-Generator-PHP-?style=for-the-badge)
-![License](https://img.shields.io/github/license/supratim-sc/QR-Generator-PHP-?style=for-the-badge)
+![GitHub stars](https://img.shields.io/github/stars/supratim-sc/QR-Generator-PHP?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/supratim-sc/QR-Generator-PHP?style=for-the-badge)
+![GitHub issues](https://img.shields.io/github/issues/supratim-sc/QR-Generator-PHP?style=for-the-badge)
+![License](https://img.shields.io/github/license/supratim-sc/QR-Generator-PHP?style=for-the-badge)
 ![PHP](https://img.shields.io/badge/PHP-Backend-blue?style=for-the-badge&logo=php)
 ![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
 
