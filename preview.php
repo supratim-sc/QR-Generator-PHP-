@@ -24,7 +24,7 @@
           class="download-btn"
           >Download</a
         >
-        <a href="index.html" class="new-btn">New QR</a>
+        <a href="index.php" class="new-btn">New QR</a>
       </div>
     </div>
 
